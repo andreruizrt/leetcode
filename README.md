@@ -1,2 +1,2 @@
-# code-sync
-Coding solutions automatically synced from dotpush extension - https://dotpush.ca/
+# LeetCode
+A repository to save all my LeetCode problems improvements
